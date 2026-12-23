@@ -1,0 +1,5 @@
+title: Scaleworks Technology Partners
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
